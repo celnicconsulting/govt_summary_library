@@ -59,20 +59,20 @@ pushes its card off the foot of the page.
 
 ## Shelf list
 
-| App | Dashboard | Published | Repository | Public |
-|---|---|---|---|---|
-| Kāinga Ora / NZ Public Housing | celnic-housing-nz.streamlit.app | yes | celnicconsulting/kainga_ora_housing_nz | yes |
-| MSD Social Support Explorer | celnic-msd.streamlit.app | no | celnicconsulting/msd-social-support-explorer | yes |
-| Four Agencies | celnic-four-agencies.streamlit.app | no | corrections_mbie_ird_oranga_tamariki | no |
-| Justice · Education · Primary · Conservation | celnic-justice-education-primary-conservation.streamlit.app | no | moj_moe_mpi_conservation | no |
-| Mid-Range Org | celnic-mid-range-org.streamlit.app | no | mid_range_org | no |
-| Cities (MCERT) | celnic-cities.streamlit.app | no | cities | no |
-| Government Summary | celnic-govt_summary.streamlit.app | yes | celnicconsulting/govt_summary_library | yes |
-| The Library | — this page — | n/a | celnicconsulting/govt_summary_library | yes |
+| App | Dashboard | Repository |
+|---|---|---|
+| Kāinga Ora / NZ Public Housing | celnic-housing-nz.streamlit.app | celnicconsulting/kainga_ora_housing_nz |
+| MSD Social Support Explorer | celnic-msd.streamlit.app | celnicconsulting/msd-social-support-explorer |
+| Four Agencies | celnic-four-agencies.streamlit.app | celnicconsulting/corrections_mbie_ird_oranga_tamariki |
+| Justice · Education · Primary · Conservation | celnic-justice-education-primary-conservation.streamlit.app | celnicconsulting/moj_moe_mpi_conservation |
+| Mid-Range Org | celnic-mid-range-org.streamlit.app | celnicconsulting/mid_range_org |
+| Cities (MCERT) | celnic-cities.streamlit.app | celnicconsulting/cities |
+| Government Summary | celnic-govt_summary.streamlit.app | celnicconsulting/govt_summary_library |
+| The Library | — this page — | celnicconsulting/govt_summary_library |
 
-Live books link out in a new tab; the rest are greyed and not clickable, with
-their URL on the hover card. To publish one, flip `dash_live` or `repo_live` to
-`True` in `APPS`.
+Every book is live and links out in a new tab. A book that is not yet published
+is greyed and not clickable, with its URL on the hover card; flip `dash_live` or
+`repo_live` in `APPS` to change that.
 
 The Library has no book on the Dashboards shelf — that book would point at the
 page you are already reading. An app opts out of a shelf with the `books` key:

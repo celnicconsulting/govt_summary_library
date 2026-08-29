@@ -66,8 +66,8 @@ APPS = [
         "chart": "stacked_area",
         "hue": 0.42,
         "dash_url": "https://celnic-msd.streamlit.app",
-        "dash_live": False,
-        "dash_meta": "Social support · repo built",
+        "dash_live": True,
+        "dash_meta": "Social support · live",
         "repo_url": "https://github.com/celnicconsulting/msd-social-support-explorer",
         "repo_live": True,
         "repo_meta": "celnicconsulting/msd-social-support-explorer",
@@ -87,12 +87,12 @@ APPS = [
         "emoji": "🏛️",
         "chart": "four_sparks",
         "hue": 0.70,
-        "dash_url": "https://celnic-four-agencies.streamlit.app",
-        "dash_live": False,
+        "dash_url": "https://celnic-four-agencies.streamlit.app/",
+        "dash_live": True,
         "dash_meta": "Corrections · MBIE · IRD · Oranga Tamariki",
         "repo_url": "https://github.com/celnicconsulting/corrections_mbie_ird_oranga_tamariki",
-        "repo_live": False,
-        "repo_meta": "corrections_mbie_ird_oranga_tamariki · not yet pushed",
+        "repo_live": True,
+        "repo_meta": "celnicconsulting/corrections_mbie_ird_oranga_tamariki",
         "story": (
             "Four departments on one record: Corrections, MBIE, Inland Revenue and "
             "Oranga Tamariki. Prison and community sentence populations, the labour "
@@ -110,11 +110,11 @@ APPS = [
         "chart": "dot_map",
         "hue": 0.55,
         "dash_url": "https://celnic-justice-education-primary-conservation.streamlit.app",
-        "dash_live": False,
-        "dash_meta": "Four portfolios · committed, unpushed",
+        "dash_live": True,
+        "dash_meta": "Four portfolios · live",
         "repo_url": "https://github.com/celnicconsulting/moj_moe_mpi_conservation",
-        "repo_live": False,
-        "repo_meta": "moj_moe_mpi_conservation · not yet pushed",
+        "repo_live": True,
+        "repo_meta": "celnicconsulting/moj_moe_mpi_conservation",
         "story": (
             "One app, four portfolios, switched from the sidebar. Justice brings "
             "victimisation, courts and legal aid; Education brings attendance, rolls "
@@ -132,11 +132,11 @@ APPS = [
         "chart": "radar",
         "hue": 0.03,
         "dash_url": "https://celnic-mid-range-org.streamlit.app",
-        "dash_live": False,
-        "dash_meta": "Seven agencies · committed, unpushed",
+        "dash_live": True,
+        "dash_meta": "Seven agencies · live",
         "repo_url": "https://github.com/celnicconsulting/mid_range_org",
-        "repo_live": False,
-        "repo_meta": "mid_range_org · not yet pushed",
+        "repo_live": True,
+        "repo_meta": "celnicconsulting/mid_range_org",
         "story": (
             "Seven mid-sized agencies held on one platform to test whether the shape "
             "scales sideways. GDP, CPI, labour and migration; trade by partner and the "
@@ -154,11 +154,11 @@ APPS = [
         "chart": "hex_heat",
         "hue": 0.86,
         "dash_url": "https://celnic-cities.streamlit.app",
-        "dash_live": False,
-        "dash_meta": "MCERT · app + extract built",
+        "dash_live": True,
+        "dash_meta": "MCERT · live",
         "repo_url": "https://github.com/celnicconsulting/cities",
-        "repo_live": False,
-        "repo_meta": "cities · public repo not yet created",
+        "repo_live": True,
+        "repo_meta": "celnicconsulting/cities",
         "story": (
             "Cities, Environment, Regions and Transport — the property record read "
             "geographically. House price index and sales volumes nationally and by "
@@ -219,15 +219,15 @@ SHELVES = [
     {
         "key": "dash",
         "name": "Dashboards",
-        "note": "The running Streamlit visualisation. Greyed covers are built locally "
-                "and not yet published.",
+        "note": "The running Streamlit visualisation. Every book on this shelf is "
+                "live — click a cover to open it.",
         "stamp": "DASHBOARD",
     },
     {
         "key": "repo",
         "name": "Repositories",
-        "note": "The public source behind the same visualisation. Greyed covers are "
-                "committed locally and not yet on GitHub.",
+        "note": "The public source behind the same visualisation, on GitHub under "
+                "celnicconsulting.",
         "stamp": "REPO",
     },
 ]
