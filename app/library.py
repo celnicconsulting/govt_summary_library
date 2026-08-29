@@ -112,9 +112,9 @@ APPS = [
         "dash_url": "https://celnic-justice-education-primary-conservation.streamlit.app",
         "dash_live": True,
         "dash_meta": "Four portfolios · live",
-        "repo_url": "https://github.com/celnicconsulting/moj_moe_mpi_conservation",
+        "repo_url": "https://github.com/celnicconsulting/justice-education-primary-conservation",
         "repo_live": True,
-        "repo_meta": "celnicconsulting/moj_moe_mpi_conservation",
+        "repo_meta": "celnicconsulting/justice-education-primary-conservation",
         "story": (
             "One app, four portfolios, switched from the sidebar. Justice brings "
             "victimisation, courts and legal aid; Education brings attendance, rolls "

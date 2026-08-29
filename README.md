@@ -64,7 +64,7 @@ pushes its card off the foot of the page.
 | Kāinga Ora / NZ Public Housing | celnic-housing-nz.streamlit.app | celnicconsulting/kainga_ora_housing_nz |
 | MSD Social Support Explorer | celnic-msd.streamlit.app | celnicconsulting/msd-social-support-explorer |
 | Four Agencies | celnic-four-agencies.streamlit.app | celnicconsulting/corrections_mbie_ird_oranga_tamariki |
-| Justice · Education · Primary · Conservation | celnic-justice-education-primary-conservation.streamlit.app | celnicconsulting/moj_moe_mpi_conservation |
+| Justice · Education · Primary · Conservation | celnic-justice-education-primary-conservation.streamlit.app | celnicconsulting/justice-education-primary-conservation |
 | Mid-Range Org | celnic-mid-range-org.streamlit.app | celnicconsulting/mid_range_org |
 | Cities (MCERT) | celnic-cities.streamlit.app | celnicconsulting/cities |
 | Government Summary | celnic-open-summary.streamlit.app | celnicconsulting/govt_summary_library |
