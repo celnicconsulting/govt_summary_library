@@ -175,7 +175,7 @@ APPS = [
         "emoji": "📈",
         "chart": "ladder",
         "hue": 0.62,
-        "dash_url": "https://celnic-govt_summary.streamlit.app",
+        "dash_url": "https://celnic-open-summary.streamlit.app/",
         "dash_live": True,
         "dash_meta": "Across every shelf · summary",
         "repo_url": "https://github.com/celnicconsulting/govt_summary_library",
