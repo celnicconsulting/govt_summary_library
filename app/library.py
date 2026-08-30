@@ -633,14 +633,46 @@ def shelf(apps, sh):
                 unsafe_allow_html=True)
 
 
+ATTRIBUTION_URL = ("https://github.com/celnicconsulting/govt_summary_library"
+                   "/blob/main/ATTRIBUTION.md")
+
+
 def render_attribution():
-    """Provenance footer: the licence the shelved data is used under."""
+    """Provenance footer: how the licences were checked, and what that changed.
+
+    The licence check is part of the method being demonstrated, so its results
+    belong on the shelf rather than only in the repository.
+    """
     with st.expander("Data sources & attribution"):
         st.markdown(
-            "Built on open data used under **CC BY 4.0** — modified and "
-            "partly synthetic; demonstration of method, not published "
-            "statistics. Full provenance: "
-            "[ATTRIBUTION.md](https://github.com/celnicconsulting/govt_summary_library/blob/main/ATTRIBUTION.md)."
+            "Built on open data — modified and partly synthetic; demonstration "
+            "of method, not published statistics. Source data is used under the "
+            "licence recorded against **each dataset**, mostly **CC BY 4.0** and "
+            "a substantial number under **CC BY 3.0 New Zealand**. Full "
+            f"provenance: [ATTRIBUTION.md]({ATTRIBUTION_URL})."
+        )
+        st.markdown(
+            "**Checked at source, per dataset.** On 30 August 2026 every dataset "
+            "behind every book was re-checked against the publisher's own page, "
+            "catalogue record or item metadata — dataset by dataset, not agency "
+            "by agency, because one ministry publishes material under several "
+            "different licences. Each manifest records the licence, where it was "
+            "read from, and how strong that evidence is. Where none could be "
+            "established the entry says `unverified`; nothing is assumed."
+        )
+        st.markdown(
+            "**One source was dropped rather than published.** Four Ministry for "
+            "Primary Industries fisheries layers are publicly downloadable, but "
+            "two carry the note *\"For internal use only unless granted "
+            "permission from the data owner\"* in their own metadata and two "
+            "carry no licence grant at all. Public availability is not a licence "
+            "to re-use, so they were not used: every table built from them was "
+            "removed from the published repository, and the tab that showed them "
+            "now explains why it is empty. Permission has been sought."
+        )
+        st.caption(
+            "A source that has to be dropped is the process working. The point "
+            "of a provenance manifest is to make that call possible and visible."
         )
 
 
@@ -655,7 +687,10 @@ st.markdown(
     '<b>the data they contain is to be untrusted</b> and must not be relied on for '
     'operational, policy or reporting purposes.</div>',
     unsafe_allow_html=True)
-st.caption("Every book lists its sources and licences — see ATTRIBUTION.md in each repository.")
+st.caption("Every book lists its sources and licences, per dataset, with the "
+           "evidence each was checked against — see ATTRIBUTION.md in each "
+           "repository. Where a source could not be licensed, it was dropped "
+           "rather than published.")
 
 q = st.text_input("Search the shelves", placeholder="Title, agency, data, status...")
 apps = APPS
