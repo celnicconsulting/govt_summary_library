@@ -1,0 +1,34 @@
+# LICENSE-DATA
+
+## Code and cover art
+
+The MIT licence covers the code and the generated cover art in this
+repository: `app/library.py`, `make_covers.py`, and the SVG jackets in
+`covers/`. The jackets are drawn entirely from code in this repository —
+deterministic rectangles, circles, polygons, lines and gradients — and
+contain no agency emblem, crest, coat of arms, logo or other official mark,
+and no third-party artwork.
+
+Note: this repository does not currently carry a standalone MIT `LICENSE`
+file. The MIT licensing of the code is stated here and in the README rather
+than in a licence text of its own.
+
+## Data
+
+**This repository redistributes no source data.** It is a shelf: a Streamlit
+index that links to the Celnic open-data demonstrators. It contains no
+datasets, no extracts, and no downloaded agency files.
+
+The data behind each shelved build remains under its publishers' own
+licences, as recorded in that repository's `DATA_SOURCES.yaml` and
+`ATTRIBUTION.md`. New Zealand government open data used by those builds is
+generally made available under Creative Commons Attribution 4.0
+International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/) in
+accordance with NZGOAL; the authoritative statement for any given dataset is
+the one in the shelved repository that uses it, not this file.
+
+The shelved repositories and their manifests are listed in
+[`DATA_SOURCES.yaml`](DATA_SOURCES.yaml).
+
+Attribution does not imply endorsement. No agency has endorsed this
+repository or the builds it indexes.

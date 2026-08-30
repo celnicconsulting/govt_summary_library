@@ -170,6 +170,56 @@ APPS = [
         "cover_note": "Cover: the H3 price map, hexagon by hexagon.",
     },
     {
+        "code": "yarraside-venues",
+        "title": "Yarraside Venues",
+        "emoji": "📘",
+        "chart": "slot_grid",
+        "hue": 0.78,
+        "dash_url": "https://celnic-yarraside-venues.streamlit.app",
+        "dash_live": False,
+        "dash_meta": "Venue hire · OData",
+        "repo_url": "https://github.com/celnicconsulting/yarraside_booking_apps",
+        "repo_live": False,
+        "repo_meta": "celnicconsulting/yarraside_booking_apps",
+        "story": (
+            "The odd book on the shelf: nothing here is real. Yarraside Venues is an "
+            "invented Melbourne venue-hire company, and the app simulates a Bookable "
+            "platform OData v4 service against it — ten venues, thirty-two spaces, "
+            "1,200 bookings and the invoices and payments behind them, all generated "
+            "from seeded RNGs. The explorer builds $select, $filter, $orderby and "
+            "$top, shows the GET it would issue with its basic-auth header, and "
+            "returns the OData envelope. Built for the Flipping the Data Team talk, "
+            "to show an API-shaped source before the API exists."
+        ),
+        "cover_note": "Cover: day of week against hour, the venue utilisation grid.",
+    },
+    {
+        "code": "yarraside-parks",
+        "title": "Yarraside Parks Trust",
+        "emoji": "🌿",
+        "chart": "capacity_bars",
+        "hue": 0.30,
+        # one repo holds both Yarraside apps, so the repo book stands with Venues
+        "books": ("dash",),
+        "dash_url": "https://celnic-yarraside-parks.streamlit.app",
+        "dash_live": False,
+        "dash_meta": "Parks bookings · REST",
+        "repo_url": "https://github.com/celnicconsulting/yarraside_booking_apps",
+        "repo_live": False,
+        "repo_meta": "celnicconsulting/yarraside_booking_apps",
+        "story": (
+            "The same trick, worked from a published specification rather than a "
+            "screenshot. Yarraside Parks Trust is an invented Melbourne parks "
+            "operator; the app simulates the Parks Australia Bookable Things "
+            "Bookings API — delivery orgs create products, products carry slots, "
+            "agents place reservations. All three pricing types are implemented, and "
+            "the specification's worked group-complex example prices at exactly "
+            "202.00. Slots carry directly reserved units and the indirect units that "
+            "setup and packup time block out. Synthetic throughout."
+        ),
+        "cover_note": "Cover: slots as tracks, units reserved against max.",
+    },
+    {
         "code": "govt-summary",
         "title": "Government Summary",
         "emoji": "📈",
@@ -219,8 +269,9 @@ SHELVES = [
     {
         "key": "dash",
         "name": "Dashboards",
-        "note": "The running Streamlit visualisation. Every book on this shelf is "
-                "live — click a cover to open it.",
+        "note": "The running Streamlit visualisation. A live book opens in a new "
+                "tab; a greyed one is not published yet — hover it for the story "
+                "and the URL it will take.",
         "stamp": "DASHBOARD",
     },
     {
@@ -393,6 +444,38 @@ def _spines(rng, ink, hi):
     return "".join(out)
 
 
+def _slot_grid(rng, ink, hi):
+    """Day of week against hour of day — the utilisation grid a venue books on."""
+    out, cols, rows = [], 7, 8
+    for c in range(cols):
+        for r in range(rows):
+            x, y = 18 + c * 24, 104 + r * 16.8
+            # evenings and the back of the week carry the load
+            v = (0.22 + 0.46 * math.sin((r + 1.4) * 0.42) ** 2
+                 + 0.22 * (c >= 4) + rng.between(-0.10, 0.14))
+            v = min(max(v, 0.05), 1.0)
+            out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="21" height="14" rx="2.2" '
+                       f'fill="{hi if v > .70 else ink}" opacity="{.16 + v * .74:.2f}"/>')
+    return "".join(out)
+
+
+def _capacity_bars(rng, ink, hi):
+    """Slots as tracks — units reserved against max, with the buffer blocked off."""
+    out = []
+    for i in range(8):
+        y = 108 + i * 17
+        out.append(f'<rect x="18" y="{y:.1f}" width="164" height="11" rx="2.5" '
+                   f'fill="{ink}" opacity=".26"/>')
+        direct = rng.between(0.22, 0.86)
+        out.append(f'<rect x="18" y="{y:.1f}" width="{direct * 164:.1f}" height="11" '
+                   f'rx="2.5" fill="{ink}" opacity=".80"/>')
+        # indirect_reserved_units: setup and packup time, blocked but not sold
+        buf = min(rng.between(0.06, 0.15), 1.0 - direct)
+        out.append(f'<rect x="{18 + direct * 164:.1f}" y="{y:.1f}" '
+                   f'width="{buf * 164:.1f}" height="11" fill="{hi}" opacity=".78"/>')
+    return "".join(out)
+
+
 CHARTS = {
     "supply_demand": _supply_demand,
     "stacked_area": _stacked_area,
@@ -402,6 +485,8 @@ CHARTS = {
     "hex_heat": _hex_heat,
     "ladder": _ladder,
     "spines": _spines,
+    "slot_grid": _slot_grid,
+    "capacity_bars": _capacity_bars,
 }
 
 
@@ -548,6 +633,17 @@ def shelf(apps, sh):
                 unsafe_allow_html=True)
 
 
+def render_attribution():
+    """Provenance footer: the licence the shelved data is used under."""
+    with st.expander("Data sources & attribution"):
+        st.markdown(
+            "Built on open data used under **CC BY 4.0** — modified and "
+            "partly synthetic; demonstration of method, not published "
+            "statistics. Full provenance: "
+            "[ATTRIBUTION.md](https://github.com/celnicconsulting/govt_summary_library/blob/main/ATTRIBUTION.md)."
+        )
+
+
 # ====================MAIN====================
 st.title("\U0001F4DA The Library")
 st.caption("Celnic open-data demonstrators · a dashboard and a repository for each")
@@ -559,6 +655,7 @@ st.markdown(
     '<b>the data they contain is to be untrusted</b> and must not be relied on for '
     'operational, policy or reporting purposes.</div>',
     unsafe_allow_html=True)
+st.caption("Every book lists its sources and licences — see ATTRIBUTION.md in each repository.")
 
 q = st.text_input("Search the shelves", placeholder="Title, agency, data, status...")
 apps = APPS
@@ -595,3 +692,5 @@ with st.expander("Shelf list (URLs)"):
           "Repository": a["repo_url"], "Public": "yes" if a["repo_live"] else "no"}
          for a in APPS],
         width="stretch", hide_index=True)
+
+render_attribution()

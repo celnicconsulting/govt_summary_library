@@ -1,0 +1,117 @@
+# DATA_SOURCES.yaml - provenance and licence manifest
+generated_by: show-me-org attribution pass, 2026-08-30
+repository: https://github.com/celnicconsulting/govt_summary_library
+note: >
+  This repository publishes no datasets. It is a shelf: a Streamlit index of the
+  Celnic open-data demonstrators. Each shelved repository carries its own
+  DATA_SOURCES.yaml and ATTRIBUTION.md recording the sources, licences and
+  modifications behind it. Cover art in covers/ is generated from code in this
+  repository and depicts no agency emblem, crest or logo.
+code_licence: MIT
+shelved_repositories:
+  - id: housing-nz
+    title: "Kāinga Ora / NZ Public Housing"
+    repository: "https://github.com/celnicconsulting/kainga_ora_housing_nz"
+    app: "https://celnic-housing-nz.streamlit.app"
+    publishers: ["Kāinga Ora", "Ministry of Housing and Urban Development (HUD)"]
+    attribution: "https://github.com/celnicconsulting/kainga_ora_housing_nz/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/kainga_ora_housing_nz/blob/main/DATA_SOURCES.yaml"
+
+  - id: msd
+    title: "MSD Social Support Explorer"
+    repository: "https://github.com/celnicconsulting/msd-social-support-explorer"
+    app: "https://celnic-msd.streamlit.app"
+    publishers: ["Ministry of Social Development (MSD)"]
+    attribution: "https://github.com/celnicconsulting/msd-social-support-explorer/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/msd-social-support-explorer/blob/main/DATA_SOURCES.yaml"
+    note: >
+      The shelf entry also names StudyLink (an MSD service) and tertiary
+      participation; the publisher of the tertiary series is not named on the
+      shelf - see that repository's own manifest.
+
+  - id: corrections-mbie-ird-oranga-tamariki
+    title: "Four Agencies"
+    repository: "https://github.com/celnicconsulting/corrections_mbie_ird_oranga_tamariki"
+    app: "https://celnic-four-agencies.streamlit.app/"
+    publishers:
+      - "Department of Corrections"
+      - "Ministry of Business, Innovation and Employment (MBIE)"
+      - "Inland Revenue (IRD)"
+      - "Oranga Tamariki"
+    attribution: "https://github.com/celnicconsulting/corrections_mbie_ird_oranga_tamariki/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/corrections_mbie_ird_oranga_tamariki/blob/main/DATA_SOURCES.yaml"
+
+  - id: justice-education-primary-conservation
+    title: "Justice · Education · Primary · Conservation"
+    repository: "https://github.com/celnicconsulting/justice-education-primary-conservation"
+    app: "https://celnic-justice-education-primary-conservation.streamlit.app"
+    publishers:
+      - "Ministry of Justice"
+      - "Ministry of Education"
+      - "Ministry for Primary Industries"
+      - "Department of Conservation"
+    attribution: "https://github.com/celnicconsulting/justice-education-primary-conservation/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/justice-education-primary-conservation/blob/main/DATA_SOURCES.yaml"
+
+  - id: mid-range-org
+    title: "Mid-Range Org"
+    repository: "https://github.com/celnicconsulting/mid_range_org"
+    app: "https://celnic-mid-range-org.streamlit.app"
+    publishers:
+      - "Ministry of Health"
+      - "Ministry for the Environment (MfE)"
+      - "Land Information New Zealand (LINZ)"
+    attribution: "https://github.com/celnicconsulting/mid_range_org/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/mid_range_org/blob/main/DATA_SOURCES.yaml"
+    note: >
+      The shelf describes seven mid-sized agencies but names only three of them
+      outright (NZ Health Survey, MfE, LINZ). The remaining series - GDP, CPI,
+      labour and migration, trade by partner, the treaty register, gaming
+      proceeds and the charities register - are described without their
+      publisher, so no agency is asserted for them here. The full publisher list
+      is in that repository's own DATA_SOURCES.yaml.
+
+  - id: cities
+    title: "Cities (MCERT)"
+    repository: "https://github.com/celnicconsulting/cities"
+    app: "https://celnic-cities.streamlit.app"
+    publishers: []
+    attribution: "https://github.com/celnicconsulting/cities/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/cities/blob/main/DATA_SOURCES.yaml"
+    note: >
+      Every tab is real published data and nothing in it is synthetic, but the
+      shelf names no publishing agency - it describes house price index, sales
+      volumes and a territorial-authority index. The publishers are recorded in
+      that repository's own DATA_SOURCES.yaml.
+
+  - id: yarraside-booking-apps
+    title: "Yarraside Venues / Yarraside Parks Trust"
+    repository: "https://github.com/celnicconsulting/yarraside_booking_apps"
+    app: "https://celnic-yarraside-venues.streamlit.app"
+    publishers: []
+    attribution: "https://github.com/celnicconsulting/yarraside_booking_apps/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/yarraside_booking_apps/blob/main/DATA_SOURCES.yaml"
+    note: >
+      One repository, two apps: Yarraside Venues
+      (https://celnic-yarraside-venues.streamlit.app) and Yarraside Parks Trust
+      (https://celnic-yarraside-parks.streamlit.app). Neither app nor the
+      repository is published yet. No open data is used: both organisations are
+      invented and every record is generated from seeded RNGs. The Parks app
+      implements the Parks Australia Bookable Things Bookings API specification;
+      the specification is a document, not a dataset, and no Parks Australia
+      data is redistributed.
+
+  - id: govt-summary-library
+    title: "Government Summary / The Library"
+    repository: "https://github.com/celnicconsulting/govt_summary_library"
+    app: "https://celnic-open-summary.streamlit.app/"
+    publishers: []
+    attribution: "https://github.com/celnicconsulting/govt_summary_library/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/govt_summary_library/blob/main/DATA_SOURCES.yaml"
+    note: >
+      This repository. Two apps live in it: Government Summary
+      (https://celnic-open-summary.streamlit.app/), which reads across the other
+      demonstrators, and The Library shelf itself, which has no separate URL
+      because it is this page. Neither publishes data of its own; the Government
+      Summary describes what the other builds hold, so its publishers are the
+      publishers of those builds, listed against each entry above.

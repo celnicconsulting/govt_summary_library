@@ -1,5 +1,12 @@
 # govt_summary_library
 
+> **Data & licence.** This shelf indexes builds made from open data used under
+> CC BY 4.0 — see [ATTRIBUTION.md](ATTRIBUTION.md) and
+> [DATA_SOURCES.yaml](DATA_SOURCES.yaml), and each shelved repository's own
+> ATTRIBUTION.md. Demonstration of method only: the data behind these builds is
+> modified and partly synthetic, and must not be relied on for operational,
+> policy, or reporting purposes.
+
 The Library — a mini Streamlit shelf of the Celnic open-data demonstrators, and
 the home of the Government Summary app that reads across them.
 
@@ -39,6 +46,8 @@ app's data rather than being decorative:
 | Justice · Education · Primary · Conservation | published school and court coordinates, scattered |
 | Mid-Range Org | seven agencies as seven axes, one coverage profile |
 | Cities (MCERT) | the H3 price map, hexagon by hexagon |
+| Yarraside Venues | day of week against hour, the venue utilisation grid |
+| Yarraside Parks Trust | slots as tracks, units reserved against max |
 
 Drawing is deterministic (`Seeded`, an LCG seeded from the app code), so a cover
 never redraws differently between runs. `covers/preview.html` is a contact sheet
@@ -67,12 +76,16 @@ pushes its card off the foot of the page.
 | Justice · Education · Primary · Conservation | celnic-justice-education-primary-conservation.streamlit.app | celnicconsulting/justice-education-primary-conservation |
 | Mid-Range Org | celnic-mid-range-org.streamlit.app | celnicconsulting/mid_range_org |
 | Cities (MCERT) | celnic-cities.streamlit.app | celnicconsulting/cities |
+| Yarraside Venues | celnic-yarraside-venues.streamlit.app *(not yet published)* | celnicconsulting/yarraside_booking_apps *(not yet public)* |
+| Yarraside Parks Trust | celnic-yarraside-parks.streamlit.app *(not yet published)* | — shares the Venues repository |
 | Government Summary | celnic-open-summary.streamlit.app | celnicconsulting/govt_summary_library |
 | The Library | — this page — | celnicconsulting/govt_summary_library |
 
-Every book is live and links out in a new tab. A book that is not yet published
-is greyed and not clickable, with its URL on the hover card; flip `dash_live` or
-`repo_live` in `APPS` to change that.
+Live books link out in a new tab. The two Yarraside books are greyed and not
+clickable because neither app is deployed yet — their URLs sit on the hover card.
+Flip `dash_live` or `repo_live` in `APPS` once they are published. To open them
+while they are still local, run them from `.claude/launch.json`
+(`yarraside-venues` on 8550, `yarraside-parks` on 8551).
 
 The Library has no book on the Dashboards shelf — that book would point at the
 page you are already reading. An app opts out of a shelf with the `books` key:
@@ -82,7 +95,10 @@ page you are already reading. An app opts out of a shelf with the `books` key:
 ```
 
 Both the Government Summary app and the Library live in this one repository, so
-their books share a repository URL but carry their own covers.
+their books share a repository URL but carry their own covers. The two Yarraside
+apps do the same — one repository, two dashboards — so Yarraside Parks Trust
+carries `"books": ("dash",)` and the shared repository book stands with
+Yarraside Venues rather than appearing twice.
 
 ## Disclaimer
 
