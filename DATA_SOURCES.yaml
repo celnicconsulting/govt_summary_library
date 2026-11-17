@@ -84,6 +84,19 @@ shelved_repositories:
       volumes and a territorial-authority index. The publishers are recorded in
       that repository's own DATA_SOURCES.yaml.
 
+  - id: nz-earthquake-prone-buildings
+    title: "NZ Earthquake-Prone Buildings"
+    repository: "https://github.com/celnicconsulting/nz_earthquake_prone_buildings"
+    app: "https://celnic-nz-earthquake-prone-buildings.streamlit.app"
+    publishers: ["Ministry of Business, Innovation and Employment (MBIE)"]
+    attribution: "https://github.com/celnicconsulting/nz_earthquake_prone_buildings/blob/main/ATTRIBUTION.md"
+    manifest: "https://github.com/celnicconsulting/nz_earthquake_prone_buildings/blob/main/DATA_SOURCES.yaml"
+    note: >
+      Every record is real published data from MBIE's earthquake-prone buildings
+      register and nothing is synthetic. The legal status shown per building is
+      derived by the build, not published by MBIE. The licence is recorded at
+      agency level and flagged in that repository's own DATA_SOURCES.yaml.
+
   - id: yarraside-booking-apps
     title: "Yarraside Venues / Yarraside Parks Trust"
     repository: "https://github.com/celnicconsulting/yarraside_booking_apps"

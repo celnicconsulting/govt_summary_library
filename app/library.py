@@ -170,6 +170,30 @@ APPS = [
         "cover_note": "Cover: the H3 price map, hexagon by hexagon.",
     },
     {
+        "code": "nz-earthquake-prone-buildings",
+        "title": "NZ Earthquake-Prone Buildings",
+        "emoji": "🏚️",
+        "chart": "three_status",
+        "hue": 0.99,
+        "dash_url": "https://celnic-nz-earthquake-prone-buildings.streamlit.app",
+        "dash_live": False,
+        "dash_meta": "EPB register · deploying",
+        "repo_url": "https://github.com/celnicconsulting/nz_earthquake_prone_buildings",
+        "repo_live": True,
+        "repo_meta": "celnicconsulting/nz_earthquake_prone_buildings",
+        "story": (
+            "MBIE's national earthquake-prone buildings register, read as a whole — "
+            "including the part of it that is legally out of date. The 2026 Amendment "
+            "Act removed Auckland from the system and the register still lists those "
+            "buildings, so the app never shows one total: it shows the records that "
+            "are legally current, the ones the Act removed, and the ones whose status "
+            "cannot be resolved from the data. An age map colours every current "
+            "building by the years left to its remediation deadline. All real "
+            "published data; the legal status is derived by the build and says so."
+        ),
+        "cover_note": "Cover: one register, counted out in three legal statuses.",
+    },
+    {
         "code": "yarraside-venues",
         "title": "Yarraside Venues",
         "emoji": "📘",
@@ -476,6 +500,23 @@ def _capacity_bars(rng, ink, hi):
     return "".join(out)
 
 
+def _three_status(rng, ink, hi):
+    """One register as a hundred squares: current, removed by the Act, unresolved."""
+    out = []
+    for i in range(100):
+        row, col = divmod(i, 10)
+        x, y = 30 + col * 14, 102 + row * 14
+        if i < 68:                       # legally current
+            fill, op = ink, rng.between(.78, .92)
+        elif i < 87:                     # removed by the 2026 Act, still listed
+            fill, op = ink, .24
+        else:                            # status unresolved
+            fill, op = hi, .88
+        out.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" '
+                   f'fill="{fill}" opacity="{op:.2f}"/>')
+    return "".join(out)
+
+
 CHARTS = {
     "supply_demand": _supply_demand,
     "stacked_area": _stacked_area,
@@ -487,6 +528,7 @@ CHARTS = {
     "spines": _spines,
     "slot_grid": _slot_grid,
     "capacity_bars": _capacity_bars,
+    "three_status": _three_status,
 }
 
 

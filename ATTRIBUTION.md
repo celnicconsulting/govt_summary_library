@@ -94,6 +94,7 @@ have produced a fuller demonstrator and a worse one.
 | Justice · Education · Primary · Conservation | Ministry of Justice; Ministry of Education; Ministry for Primary Industries; Department of Conservation | [ATTRIBUTION.md](https://github.com/celnicconsulting/justice-education-primary-conservation/blob/main/ATTRIBUTION.md) |
 | Mid-Range Org | Ministry of Health; Ministry for the Environment (MfE); Land Information New Zealand (LINZ); and further agencies not named on the shelf | [ATTRIBUTION.md](https://github.com/celnicconsulting/mid_range_org/blob/main/ATTRIBUTION.md) |
 | Cities (MCERT) | not named on the shelf — see that repository's manifest | [ATTRIBUTION.md](https://github.com/celnicconsulting/cities/blob/main/ATTRIBUTION.md) |
+| NZ Earthquake-Prone Buildings | Ministry of Business, Innovation and Employment (MBIE) | [ATTRIBUTION.md](https://github.com/celnicconsulting/nz_earthquake_prone_buildings/blob/main/ATTRIBUTION.md) |
 | Yarraside Venues / Yarraside Parks Trust | none — invented organisations, fully synthetic records | [ATTRIBUTION.md](https://github.com/celnicconsulting/yarraside_booking_apps/blob/main/ATTRIBUTION.md) |
 | Government Summary / The Library | none of its own — it summarises the builds above | [ATTRIBUTION.md](https://github.com/celnicconsulting/govt_summary_library/blob/main/ATTRIBUTION.md) |
 

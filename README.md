@@ -46,6 +46,7 @@ app's data rather than being decorative:
 | Justice · Education · Primary · Conservation | published school and court coordinates, scattered |
 | Mid-Range Org | seven agencies as seven axes, one coverage profile |
 | Cities (MCERT) | the H3 price map, hexagon by hexagon |
+| NZ Earthquake-Prone Buildings | one register, counted out in three legal statuses |
 | Yarraside Venues | day of week against hour, the venue utilisation grid |
 | Yarraside Parks Trust | slots as tracks, units reserved against max |
 
@@ -76,6 +77,7 @@ pushes its card off the foot of the page.
 | Justice · Education · Primary · Conservation | celnic-justice-education-primary-conservation.streamlit.app | celnicconsulting/justice-education-primary-conservation |
 | Mid-Range Org | celnic-mid-range-org.streamlit.app | celnicconsulting/mid_range_org |
 | Cities (MCERT) | celnic-cities.streamlit.app | celnicconsulting/cities |
+| NZ Earthquake-Prone Buildings | celnic-nz-earthquake-prone-buildings.streamlit.app *(deploying)* | celnicconsulting/nz_earthquake_prone_buildings |
 | Yarraside Venues | celnic-yarraside-venues.streamlit.app *(not yet published)* | celnicconsulting/yarraside_booking_apps *(not yet public)* |
 | Yarraside Parks Trust | celnic-yarraside-parks.streamlit.app *(not yet published)* | — shares the Venues repository |
 | Government Summary | celnic-open-summary.streamlit.app | celnicconsulting/govt_summary_library |
